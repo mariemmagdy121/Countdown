@@ -1,0 +1,119 @@
+﻿body {
+    color: aliceblue;
+    background-color: #5a32a8;
+    margin: 50px;
+    border-radius: 5px;
+}
+
+.first-container{
+    margin-top:250px;
+    text-align:center;
+    justify-content:center;
+    align-items:center;
+    display:flex;
+}
+
+
+input, button {
+    display: flex;
+    padding: 20px;
+    margin: 5px;
+    margin-top: 20px;
+    font-size: 20px;
+    align-items: center;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    margin-left:105px;
+    margin-top:20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: #8332a8;
+    color: white;
+    cursor: pointer;
+}
+
+    button:hover {
+        background-color: #8f32a8;
+    }
+
+.input h1 {
+    font-size:50px;
+    margin: 0;
+    margin-top: 8%;
+    align-items: center;
+    justify-content: center;
+    text-decoration: solid;
+}
+
+    .input h1:hover {
+        color: #d9d3e0;
+    }
+
+
+.text{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-size:50px ;
+    flex-direction:column;
+}
+
+.text p {
+    margin:0;
+}
+
+.text h1 {
+    margin:0;
+    margin-top:0;
+    text-decoration:solid;
+}
+
+    .text p:hover {
+        color: #d9d3e0;
+    }
+
+    .text h1:hover {
+        color: #d9d3e0;
+    }
+
+.flex-containers{
+    display: flex;
+    align-items:center;
+    width:100%;
+    justify-content:center;
+}
+
+    .flex-containers > div {
+        box-shadow: 0 8px 10px 0px black;
+        background-color: #8332a8;
+        border-radius: 5px;
+        font-size: 30px;
+        margin: 10px;
+        margin-top: 5%;
+        width: 20%;
+        text-align: center;
+    }
+
+        .flex-containers > div:hover {
+            background-color: #8f32a8;
+        }
+
+.boxhead {
+    background-color: black;
+    margin-top: 0;
+    border-radius:3px;
+}
+
+    .boxhead:hover {
+        background-color: #211f1f;
+    }
+
+    .box-text {
+        margin-top: 0;
+        z-index: 3;
+    }
